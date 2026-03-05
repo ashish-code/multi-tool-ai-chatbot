@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+agent_env/
+.DS_Store
+.env
+*.xlsx
+*.pdf
+*.txt
+output/
