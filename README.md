@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="docs/banner.svg" alt="Multi-Tool AI Chatbot — LangGraph agent with baseline RAG, multi-agent consensus, and DeepSeek" width="100%">
+</div>
 # Multi-Tool AI Chatbot
 
 A **LangGraph-orchestrated AI agent** with three progressively sophisticated variants: a baseline RAG chatbot, a **Multi-Agent Consensus Protocol (MCP)** resolver for conflicting knowledge sources, and a **DeepSeek LLM** variant with HuggingFace embeddings. Uses a corporate knowledge base (employees, projects, reports) as the demo domain.
