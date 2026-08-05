@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1120"/><stop offset="1" stop-color="#111C33"/></linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.5"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.28"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="15" fill="none" stroke="#A78BFA" stroke-opacity="0.22"/>
+  <rect x="64" y="70" width="4" height="150" rx="2" fill="#A78BFA"/>
+  <text x="88" y="86" fill="#A78BFA" font-size="15" font-weight="700" letter-spacing="3">LANGGRAPH · MULTI-AGENT CONSENSUS</text>
+  <text x="86" y="150" fill="#F4F7FB" font-size="46" font-weight="800" letter-spacing="0.5">Multi-Tool AI Chatbot</text>
+  <text x="88" y="192" fill="#9AA7BD" font-size="21">One LangGraph agent in three variants — baseline RAG,</text><text x="88" y="219" fill="#9AA7BD" font-size="21">multi-agent consensus for conflicting sources, and DeepSeek.</text>
+  <g font-size="15" font-weight="600" fill="#C7D2E4"><g><rect x="88" y="244" width="102" height="30" rx="15" fill="#18233A" stroke="#A78BFA" stroke-opacity="0.45"/><text x="139" y="264" text-anchor="middle">LangGraph</text></g><g><rect x="200" y="244" width="69" height="30" rx="15" fill="#18233A" stroke="#A78BFA" stroke-opacity="0.45"/><text x="234.5" y="264" text-anchor="middle">FAISS</text></g><g><rect x="279" y="244" width="94" height="30" rx="15" fill="#18233A" stroke="#A78BFA" stroke-opacity="0.45"/><text x="326" y="264" text-anchor="middle">DeepSeek</text></g><g><rect x="383" y="244" width="77" height="30" rx="15" fill="#18233A" stroke="#A78BFA" stroke-opacity="0.45"/><text x="421.5" y="264" text-anchor="middle">Gradio</text></g><g><rect x="470" y="244" width="53" height="30" rx="15" fill="#18233A" stroke="#A78BFA" stroke-opacity="0.45"/><text x="496.5" y="264" text-anchor="middle">RAG</text></g></g>
+  <g stroke-linecap="round">
+      <circle cx="862" cy="150" r="13" fill="#141d33" stroke="#A78BFA" stroke-width="2"/><circle cx="862" cy="150" r="4" fill="#A78BFA"/>
+      <g stroke="#A78BFA" stroke-opacity="0.5" stroke-width="2" fill="none"><path d="M875,150 C905,150 905,102 933,102"/><path d="M875,150 H933"/><path d="M875,150 C905,150 905,198 933,198"/></g>
+      <g fill="#141d33" stroke="#A78BFA" stroke-width="2"><circle cx="948" cy="102" r="15"/><circle cx="948" cy="150" r="15"/><circle cx="948" cy="198" r="15"/></g>
+      <g stroke="#A78BFA" stroke-opacity="0.5" stroke-width="2" fill="none"><path d="M963,102 C995,102 995,150 1027,150"/><path d="M963,150 H1027"/><path d="M963,198 C995,198 995,150 1027,150"/></g>
+      <circle cx="1048" cy="150" r="22" fill="#1a2340" stroke="#A78BFA" stroke-width="2.5"/>
+      <path d="M1039,150 l6,7 l12,-15" stroke="#A78BFA" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+      <path d="M1072,150 H1098" stroke="#A78BFA" stroke-width="2"/><path d="M1098,150 l-8,-5 l0,10 Z" fill="#A78BFA"/>
+      <g stroke="#A78BFA" stroke-width="2"><path d="M1106,142 H1140 M1106,150 H1128 M1106,158 H1136"/></g>
+    </g>
+</svg>
